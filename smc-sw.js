@@ -1,4 +1,4 @@
-const CACHE = 'smc-logbook-v4';
+const CACHE = 'smc-logbook-v5';
 const ASSETS = ['./', './index.html'];
 
 self.addEventListener('install', (event) => {
